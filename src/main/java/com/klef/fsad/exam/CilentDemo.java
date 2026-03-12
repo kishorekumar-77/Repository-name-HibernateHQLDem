@@ -25,7 +25,6 @@ public class CilentDemo
 
         tx.commit();
 
-        // Update using HQL
         session.beginTransaction();
 
         String hql = "update Movie set name=?1, status=?2 where id=?3";
